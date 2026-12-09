@@ -73,6 +73,11 @@
       "androidMajor": 17
     },
     {
+      "manufacturer": "samsung",
+      "model": "SM-S936U",
+      "androidMajor": 17
+    },
+    {
       "manufacturer": "Xiaomi",
       "model": "25113PN0EG",
       "androidMajor": 16
