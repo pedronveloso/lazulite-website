@@ -7,6 +7,21 @@ showMetadata: false
 motion: changelog
 ---
 
+<h2 id="2026-12" class="changelog-version"><a href="#2026-12" aria-label="链接到版本 2026.12">2026.12</a></h2>
+
+### 新增
+
+- Samsung SSC UHQ 启用时，Lazulite 现在会显示 24 位、96 kHz 的蓝牙音频格式。
+
+### 改进
+
+- 如果 Shizuku 断开连接或无法访问诊断数据，Lazulite 可以在有权限的情况下改用 ADB 或 root 权限重试。授予 ADB 权限后，无需重启应用即可生效。
+- 即使部分日志无法获取，Lazulite 也会导出已收集到的诊断日志，并注明每份日志使用的访问方式。
+
+### 修复
+
+- 蓝牙音频位深缺失或无法识别时，现在会显示为未知，其他编解码器详情仍会正常显示。
+
 <h2 id="2026-11" class="changelog-version"><a href="#2026-11" aria-label="链接到版本 2026.11">2026.11</a></h2>
 
 ### 新增

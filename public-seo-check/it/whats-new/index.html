@@ -339,21 +339,35 @@ Novità di Lazulite
     <h1>Novità</h1>
     
     <div>
-        <h2 id="2026-11" class="changelog-version"><a href="#2026-11" aria-label="Link alla versione 2026.11">2026.11</a></h2>
+        <h2 id="2026-12" class="changelog-version"><a href="#2026-12" aria-label="Link alla versione 2026.12">2026.12</a></h2>
 <h3 id="novità">Novità</h3>
+<ul>
+<li>Lazulite ora mostra il formato audio Bluetooth a 24 bit e 96 kHz quando Samsung SSC UHQ è attivo.</li>
+</ul>
+<h3 id="miglioramenti">Miglioramenti</h3>
+<ul>
+<li>Se Shizuku si disconnette o non riesce ad accedere ai dati diagnostici, Lazulite può riprovare usando il permesso ADB o l&rsquo;accesso root, se disponibili. Il permesso ADB ha effetto appena viene concesso, senza riavviare l&rsquo;app.</li>
+<li>Le esportazioni diagnostiche includono i log che Lazulite è riuscita a raccogliere, anche se alcuni non sono disponibili. Per ogni log viene indicato il metodo di accesso usato.</li>
+</ul>
+<h3 id="correzioni">Correzioni</h3>
+<ul>
+<li>Se la profondità di bit del Bluetooth manca o ha un valore non riconosciuto, ora viene indicata come sconosciuta. Gli altri dettagli del codec restano visibili.</li>
+</ul>
+<h2 id="2026-11" class="changelog-version"><a href="#2026-11" aria-label="Link alla versione 2026.11">2026.11</a></h2>
+<h3 id="novità-1">Novità</h3>
 <ul>
 <li>Aggiunto il supporto per la riproduzione audio tramite Android Auto.</li>
 <li>Ora puoi consultare i dettagli della riproduzione anche quando ascolti dagli altoparlanti del dispositivo, senza Bluetooth.</li>
 <li>Aggiunte informazioni sperimentali sull&rsquo;audio spaziale e sul rilevamento dei movimenti della testa per i dispositivi Bluetooth compatibili. Puoi attivarle nelle Impostazioni.</li>
 </ul>
-<h3 id="miglioramenti">Miglioramenti</h3>
+<h3 id="miglioramenti-1">Miglioramenti</h3>
 <ul>
 <li>Impostazioni semplificate per trovare più facilmente le opzioni di riproduzione, i controlli sulla privacy e l&rsquo;assistenza.</li>
 <li>I formati audio ora usano nomi familiari come AAC e FLAC.</li>
 <li>Le sezioni espandibili hanno animazioni più fluide e sono più facili da toccare.</li>
 <li>Spiegazioni più chiare su come l&rsquo;accelerazione hardware Bluetooth influisce sul consumo della batteria e sulla qualità del suono.</li>
 </ul>
-<h3 id="correzioni">Correzioni</h3>
+<h3 id="correzioni-1">Correzioni</h3>
 <ul>
 <li>Gli aggiornamenti automatici della riproduzione ora funzionano con più app musicali e multimediali.</li>
 <li>Rilevamento più preciso del dispositivo Bluetooth in uso e del formato audio in riproduzione.</li>
@@ -361,20 +375,20 @@ Novità di Lazulite
 <li>Gli elenchi dei codec supportati non mostrano più voci sconosciute che possono creare confusione.</li>
 </ul>
 <h2 id="2026-10" class="changelog-version"><a href="#2026-10" aria-label="Link alla versione 2026.10">2026.10</a></h2>
-<h3 id="novità-1">Novità</h3>
+<h3 id="novità-2">Novità</h3>
 <ul>
 <li>Supporto per tablet! Lazulite ora sfrutta meglio gli schermi più grandi.</li>
 <li>La nuova scheda Stato della riproduzione nella schermata Home mostra i nuovi underrun audio (quando un buffer audio non riceve dati a sufficienza), gli scarti dei buffer audio in uscita e i problemi di connessione audio segnalati da Android e rilevati durante gli aggiornamenti mentre ascolti.</li>
 <li>Ora è disponibile il giapponese 🇯🇵.</li>
 </ul>
-<h3 id="miglioramenti-1">Miglioramenti</h3>
+<h3 id="miglioramenti-2">Miglioramenti</h3>
 <ul>
 <li>La sezione dell&rsquo;offload hardware A2DP ora distingue tra &ldquo;Disponibile&rdquo; e &ldquo;Abilitato&rdquo;. &ldquo;Abilitato&rdquo; appare solo quando l&rsquo;opzione di offload del sistema è attiva, l&rsquo;audio è in riproduzione e il codec attivo è nell&rsquo;elenco dei codec supportati per l&rsquo;offload.</li>
 <li>La risoluzione più affidabile dell&rsquo;indirizzo Bluetooth del dispositivo connesso migliora la ricerca del produttore e i dettagli del dispositivo.</li>
 <li>Le icone ora rappresentano meglio il tipo di dispositivo su cui ascolti, con icone distinte per altoparlanti, cuffie, orologi, sistemi audio per auto e ricevitori audio.</li>
 <li>Ora è possibile visualizzare il livello della batteria di un maggior numero di dispositivi audio connessi.</li>
 </ul>
-<h3 id="correzioni-1">Correzioni</h3>
+<h3 id="correzioni-2">Correzioni</h3>
 <ul>
 <li>Corretti diversi bug minori.</li>
 </ul>
