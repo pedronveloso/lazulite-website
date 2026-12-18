@@ -7,6 +7,21 @@ showMetadata: false
 motion: changelog
 ---
 
+<h2 id="2026-12" class="changelog-version"><a href="#2026-12" aria-label="Enlace a la versión 2026.12">2026.12</a></h2>
+
+### Novedades
+
+- Lazulite ahora muestra el formato de audio Bluetooth de 24 bits y 96 kHz cuando Samsung SSC UHQ está activo.
+
+### Mejoras
+
+- Si Shizuku se desconecta o no puede acceder a los datos de diagnóstico, Lazulite puede volver a intentarlo con el permiso ADB o con acceso root, si están disponibles. El permiso ADB se aplica en cuanto lo concedes, sin reiniciar la app.
+- Las exportaciones de diagnóstico incluyen los registros que Lazulite ha podido recopilar e indican cómo se obtuvo cada uno, aunque falten algunos.
+
+### Correcciones
+
+- Si falta la profundidad de bits de Bluetooth o su valor no se reconoce, ahora se muestra como desconocida. Los demás detalles del códec siguen visibles.
+
 <h2 id="2026-11" class="changelog-version"><a href="#2026-11" aria-label="Enlace a la versión 2026.11">2026.11</a></h2>
 
 ### Novedades
