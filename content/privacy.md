@@ -1,7 +1,7 @@
 ---
 title: "Privacy"
 seoTitle: "Lazulite Privacy Policy"
-description: "Lazulite privacy policy: website analytics, optional crash diagnostics, vendor lookup, questionnaires, diagnostic logs, and private device captures."
+description: "Lazulite privacy policy: website analytics, optional crash diagnostics, manufacturer lookup, questionnaires, diagnostic logs, and private device captures."
 date: 2026-09-10T00:00:00+02:00
 lastmod: 2026-10-19T00:00:00+02:00
 draft: false
