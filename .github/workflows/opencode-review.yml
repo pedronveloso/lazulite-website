@@ -16,34 +16,66 @@ concurrency:
 
 jobs:
   review:
-    if: github.event.pull_request.head.repo.full_name == github.repository
+    if: >-
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.event.pull_request.user.login != 'dependabot[bot]'
     runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      # Nobody can answer a permission prompt in CI, so anything OpenCode would ask about hangs the
+      # run until it times out. Deny those requests instead, and the reviewer carries on without them.
+      OPENCODE_PERMISSION: >-
+        {"external_directory": "deny", "doom_loop": "deny",
+        "read": {"*.env": "deny", "*.env.*": "deny"}}
+      REVIEW_PROMPT: |
+        Review this pull request following the repository guidelines in AGENTS.md.
+        - Check for correctness and potential bugs in content front matter, links,
+          config.toml, raw HTML sections, SCSS, and Hugo layouts
+        - Flag build artifacts committed to the PR (public/ and resources/_gen/ must
+          never be committed)
+        - Flag user-facing strings or content that were not added/updated in every
+          locale (en/es/zh/it/ja), following the name.<lang>.md translation convention
+        - Verify privacy and security rules: sanitize URLs, tokens, and credentials
+          from logs; never commit secrets (watch config.toml and netlify.toml for new
+          keys); keep cleartext exceptions narrow
+        - The Link Check workflow already runs the Node tests, the FAQ discovery test,
+          the public-seo-check/ snapshot comparison, and the link check. There are no
+          browser tests, so call out changes that need manual verification
+        - Suggest concrete, actionable improvements with file references
+        Post the resulting review on the pull request.
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
         with:
           persist-credentials: true
 
+      # Upstream removed its GitHub Action (anomalyco/opencode#59032), so install the CLI directly.
+      # Newer CLI releases no longer have `github run`; keep this version pinned.
+      - name: Install OpenCode
+        run: npm install --global opencode-ai@1.19.5
+
+      # Use only models that OpenCode Zen lists as zero-retention and not used for training:
+      # https://opencode.ai/docs/zen/#privacy. Several free models, such as big-pickle, are not.
       - name: Run OpenCode review
-        uses: anomalyco/opencode/github@97178e54b8c0940719a64f1a8595c794cbf1e50b # v1.18.32
+        id: review
+        continue-on-error: true
+        timeout-minutes: 13
+        run: opencode github run
         env:
           OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          model: opencode/big-pickle
-          use_github_token: true
-          prompt: |
-            Review this pull request following the repository guidelines in AGENTS.md.
-            - Check for correctness and potential bugs in content front matter, links,
-              config.toml, raw HTML sections, SCSS, and Hugo layouts
-            - Flag build artifacts committed to the PR (public/ and resources/_gen/ must
-              never be committed)
-            - Flag user-facing strings or content that were not added/updated in every
-              locale (en/es/zh/it), following the name.<lang>.md translation convention
-            - Verify privacy and security rules: sanitize URLs, tokens, and credentials
-              from logs; never commit secrets (watch config.toml and netlify.toml for new
-              keys); keep cleartext exceptions narrow
-            - Note that there is no automated test setup, and call out changes that need
-              manual verification or the existing link check
-            - Suggest concrete, actionable improvements with file references
-            Post the resulting review on the pull request.
+          MODEL: opencode/deepseek-v4.1-flash-free
+          USE_GITHUB_TOKEN: "true"
+          PROMPT: ${{ env.REVIEW_PROMPT }}
+
+      # Free models are rate limited and can stall; retry once on a different provider.
+      - name: Retry OpenCode review with fallback model
+        if: steps.review.outcome != 'success'
+        timeout-minutes: 14
+        run: opencode github run
+        env:
+          OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          MODEL: opencode/hy4-flash-free
+          USE_GITHUB_TOKEN: "true"
+          PROMPT: ${{ env.REVIEW_PROMPT }}
