@@ -156,7 +156,7 @@
 <details data-umami-faq="vendor_lookup">
 <summary>What does Lazulite's Bluetooth manufacturer lookup identify?</summary>
 <div class="faq-body">
-<p>With "Look up destination vendor" enabled in Settings, Lazulite uses the connected Bluetooth audio device's <strong>MAC address prefix</strong> to look up the associated manufacturer, when available. This may identify the <strong>Bluetooth chipset manufacturer</strong> rather than the brand of your headphones, speaker, or other audio device. A result is not always available, for example when the address is randomized or the lookup has no matching record.</p>
+<p>With "Look up device manufacturer" enabled in Settings, Lazulite uses the connected Bluetooth audio device's <strong>MAC address prefix</strong> to look up the associated manufacturer, when available. This may identify the <strong>Bluetooth chipset manufacturer</strong> rather than the brand of your headphones, speaker, or other audio device. A result is not always available, for example when the address is randomized or the lookup has no matching record.</p>
 <p>This is on by default when no preference has been saved; existing choices are preserved. You can turn it off in Settings. When enabled, Lazulite sends only the first three pairs of the destination MAC address to MACLookup to identify the vendor. No other part of the address is ever sent.</p>
 </div>
 </details>
@@ -170,8 +170,8 @@
 <div class="faq-body">
 <p>Lazulite performs all audio analysis locally on your device. No data leaves your phone unless you choose to share it.</p>
 <p><strong>Optional crash diagnostics:</strong> Lazulite does not collect app usage analytics. Crash diagnostics are off by default; if you enable them, crash reports and technical diagnostic logs may be sent to Google Firebase Crashlytics to help improve stability. Locally stored reports may upload after you opt in.</p>
-<p><strong>Optional vendor lookup:</strong> When "Look up destination vendor" is enabled in Settings, Lazulite sends the first three pairs of your connected device's MAC address to MACLookup to identify its manufacturer. No other part of the address is sent, and the setting is on by default when no preference has been saved. Existing choices are preserved, and you can turn it off in Settings.</p>
-<p><strong>Want to opt out?</strong> Go to Settings → Disable "Crash diagnostics" or "Look up destination vendor".</p>
+<p><strong>Optional vendor lookup:</strong> When "Look up device manufacturer" is enabled in Settings, Lazulite sends the first three pairs of your connected device's MAC address to MACLookup to identify its manufacturer. No other part of the address is sent, and the setting is on by default when no preference has been saved. Existing choices are preserved, and you can turn it off in Settings.</p>
+<p><strong>Want to opt out?</strong> Go to Settings → Disable "Crash diagnostics" or "Look up device manufacturer".</p>
 </div>
 </details>
 
