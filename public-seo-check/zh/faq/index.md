@@ -92,7 +92,7 @@
 <details id="tablet_support" data-umami-faq="tablet_support">
 <summary>Lazulite 支持 Android 平板电脑吗？</summary>
 <div class="faq-body">
-<p>支持。Lazulite 既适用于手机，也支持<strong>Android 平板电脑</strong>，界面布局会适应更大的屏幕。</p>
+<p>支持。Lazulite 既支持手机，也支持 <strong>Android 平板电脑</strong>，界面布局会适应更大的屏幕。</p>
 <p>通过平板电脑的扬声器或有线耳机收听时，可以查看<strong>播放应用报告的输出</strong>。连接蓝牙音频设备后，还可以查看编解码器和传输详情。可用信息取决于平板电脑、Android 版本和播放应用。</p>
 </div>
 </details>
@@ -139,7 +139,7 @@
 <details data-umami-faq="codec_expectations">
 <summary>为什么流媒体应用显示的编解码器有时和预期不一样？</summary>
 <div class="faq-body">
-<p><strong>Hi-Fi</strong> 是一个宽泛的标签，并不代表某种确切的音频格式。不同服务使用这个标签时，可能涵盖从低于 CD 音质的音频流到录音室级分辨率的音频格式。</p>
+<p><strong>Hi-Fi</strong> 是一个宽泛的标签，并不代表某种确切的音频格式。不同服务使用这个标签时，可能涵盖从低于 CD 音质的音频流到录音室级规格的音频格式。</p>
 <p>在音频路径详情中，Lazulite 会显示<strong>播放应用报告的输出</strong>，包括信息可用时的采样率和位深，让你了解应用实际输出的格式。</p>
 <p>通过蓝牙播放时，Android 会使用手机或平板电脑与音频设备协商选定的<strong>蓝牙编解码器</strong>，对这些输出重新编码后传输。报告的格式不能验证原始录音的保真度，也不能测量实际听感。</p>
 </div>
@@ -192,5 +192,5 @@
 
 ## 还有其他问题？
 
-如果你仍然卡住，或者有这里没有覆盖的问题，可以[给我们发邮件](mailto:lazulite@pnvdigital.com)，我们会帮你处理。
+如果问题仍未解决，或者这里没有提到你的问题，可以[给我们发邮件](mailto:lazulite@pnvdigital.com)，我们会帮你处理。
 
