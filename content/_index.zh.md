@@ -33,7 +33,7 @@ description = "适用于 Android 的蓝牙音频检查工具。查看当前使�
 
   <div class="two-column">
     <div class="column">
-      {{< app-media role="home" alt="Lazulite 主页，显示当前 aptX Adaptive 编解码器和蓝牙音频路径" >}}
+      {{< app-media role="home" alt="Lazulite 首页，显示当前 aptX Adaptive 编解码器和蓝牙音频路径" >}}
     </div>
     <div class="column">
       <h2 class="section-title section-title--left">查看当前使用的蓝牙编解码器</h2>
@@ -56,11 +56,11 @@ description = "适用于 Android 的蓝牙音频检查工具。查看当前使�
     <div class="column">
       <h2 class="section-title section-title--left">蓝牙故障，还是连接太差？</h2>
       <p class="feature-body">
-        播放健康状态会在每次刷新时对比 Android 诊断信息。查看新报告的音频欠载、输出缓冲区丢弃，以及可归属于当前播放设备的连接问题。
+        播放诊断会在每次刷新时对比 Android 诊断信息。查看新报告的音频数据不足、输出缓冲区丢弃音频数据，以及与当前播放设备有关的连接问题。
       </p>
       <ul class="feature-body feature-list">
-        <li>音频缓冲区数据不足</li>
-        <li>输出音频缓冲区丢弃</li>
+        <li>音频数据不足</li>
+        <li>输出缓冲区丢弃音频数据</li>
         <li>播放期间近期报告的连接问题</li>
         <li>检查范围取决于设备提供的诊断信息</li>
       </ul>
@@ -69,7 +69,7 @@ description = "适用于 Android 的蓝牙音频检查工具。查看当前使�
       </p>
     </div>
     <div class="column">
-      {{< app-media role="playback-health" alt="播放健康状态卡片，显示新报告的音频欠载和输出缓冲区丢弃" >}}
+      {{< app-media role="playback-health" alt="播放诊断卡片，显示新报告的音频数据不足和输出缓冲区丢弃音频数据" >}}
     </div>
   </div>
 </section>
@@ -82,7 +82,7 @@ description = "适用于 Android 的蓝牙音频检查工具。查看当前使�
   <div class="improve-section">
     {{< audio-art kind="earbud" >}}
     <div class="improve-section__image">
-      {{< app-media role="setup-tips" alt="高解析度设置建议，附有蓝牙设置快捷入口" >}}
+      {{< app-media role="setup-tips" alt="高清编解码器设置建议，附有蓝牙设置快捷入口" >}}
     </div>
   </div>
 </section>
@@ -90,7 +90,7 @@ description = "适用于 Android 的蓝牙音频检查工具。查看当前使�
 <section class="section app-showcase">
   <h2 class="section-title">实际效果一目了然</h2>
   <div class="screenshot-mockup">
-    {{< app-media role="home-video" alt="带 Pixel 8 设备边框的 Lazulite 主页录像，显示 LDAC 详情" >}}
+    {{< app-media role="home-video" alt="带 Pixel 8 设备边框的 Lazulite 首页录像，显示 LDAC 详情" >}}
   </div>
 </section>
 
