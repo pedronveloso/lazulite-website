@@ -214,6 +214,37 @@ Use natural prompts such as 「再生を始めてから更新してみてくだ�
 「確認できた範囲では新たな問題はありません」. Android setting labels can vary by
 version and manufacturer; include recognizable alternatives when necessary.
 
+### Simplified Chinese
+
+Write for listeners in mainland China in short, plain sentences. Use 你, never 您, and drop the
+pronoun when it is not needed. Prefer verbs over chains of nouns, and avoid word-for-word
+structures such as 「可归属于……」. Use full-width Chinese punctuation, with “ ” around setting
+names in running text, and a space between Chinese and Latin text or numbers, such as 「支持 LDAC」.
+
+The Android [Simplified Chinese guidance](../../android/lazulite-android/PRODUCT.md#simplified-chinese)
+holds the full term list, the terms to avoid, and how each was chosen against Android, Xiaomi, and
+Huawei wording. Change a term there first, then here and in the content.
+
+| Concept | Preferred Chinese |
+| --- | --- |
+| Codec / supported codecs | 编解码器 / 支持的编解码器 |
+| Sample rate / bit depth / bitrate | 采样率 / 位深 / 比特率 |
+| High-resolution codec / Hi-Res audio | 高清编解码器 / Hi-Res 音频 |
+| Source device / destination | 源设备 / 接收设备 |
+| Playback app output | 播放应用输出 |
+| Audio path / Bluetooth transport | 音频路径 / 蓝牙传输 |
+| Spatial audio / head tracking | 空间音频 / 头部跟踪 |
+| Playback health | 播放诊断 |
+| Audio underrun | 音频数据不足 |
+| Outgoing buffer drop | 输出缓冲区丢弃音频数据 |
+| Hardware offload | 硬件分流; the FAQ question also gives 硬件卸载, the name on older phones |
+| Manufacturer / vendor | 制造商, never 供应商 |
+| Notification access | 通知使用权 |
+| Home (app screen) | 首页, never 主屏幕, which means the phone's launcher |
+
+When copy names an app setting, copy its current Chinese label exactly from the app's
+`values-zh-rCN/strings.xml`, such as “查询设备制造商” and “崩溃诊断信息”.
+
 ## Simplified Chinese codec emphasis
 
 The Simplified Chinese homepage intentionally leads the codec examples in its
