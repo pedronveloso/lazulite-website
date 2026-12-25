@@ -84,6 +84,11 @@
     },
     {
       "manufacturer": "Xiaomi",
+      "model": "2512BPNDAC",
+      "androidMajor": 17
+    },
+    {
+      "manufacturer": "Xiaomi",
       "model": "Redmi Note 9 Pro Max",
       "androidMajor": 12
     }
