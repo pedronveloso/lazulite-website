@@ -157,7 +157,7 @@
 <summary>Che cosa identifica la ricerca del produttore Bluetooth di Lazulite?</summary>
 <div class="faq-body">
 <p>Con "Cerca il produttore del dispositivo" attivo nelle Impostazioni, Lazulite usa il <strong>prefisso dell'indirizzo MAC</strong> del dispositivo audio Bluetooth collegato per cercare il produttore associato, quando disponibile. Il risultato può identificare il <strong>produttore del chipset Bluetooth</strong> anziché la marca delle cuffie, dell'altoparlante o di un altro dispositivo audio. Il risultato non è sempre disponibile, ad esempio se l'indirizzo è casuale o la ricerca non trova un record corrispondente.</p>
-<p>Questa opzione è attiva per impostazione predefinita se non è stata salvata una preferenza; le scelte esistenti vengono rispettate. Puoi disattivarla nelle Impostazioni. Quando è attiva, Lazulite invia solo le prime tre coppie dell'indirizzo MAC di destinazione a MACLookup per identificare il fornitore. Nessun'altra parte dell'indirizzo viene mai inviata.</p>
+<p>Questa opzione è attiva per impostazione predefinita se non è stata salvata una preferenza; le scelte esistenti vengono rispettate. Puoi disattivarla nelle Impostazioni. Quando è attiva, Lazulite invia solo le prime tre coppie dell'indirizzo MAC di destinazione a MACLookup per identificare il produttore. Nessun'altra parte dell'indirizzo viene mai inviata.</p>
 </div>
 </details>
 
@@ -170,7 +170,7 @@
 <div class="faq-body">
 <p>Lazulite esegue tutta l'analisi audio localmente sul tuo dispositivo. Nessun dato lascia il telefono, a meno che tu non scelga di condividerlo.</p>
 <p><strong>Diagnostica degli arresti anomali facoltativa:</strong> Lazulite non raccoglie analisi dell'utilizzo dell'app. La diagnostica degli arresti anomali è disattivata per impostazione predefinita; se la attivi, report sugli arresti anomali e log diagnostici tecnici possono essere inviati a Google Firebase Crashlytics per migliorare la stabilità. I report archiviati localmente possono essere caricati dopo l'attivazione.</p>
-<p><strong>Ricerca del fornitore opzionale:</strong> quando "Cerca il produttore del dispositivo" è attivo nelle Impostazioni, Lazulite invia le prime tre coppie dell'indirizzo MAC del tuo dispositivo connesso a MACLookup per identificarne il produttore. Nessun'altra parte dell'indirizzo viene inviata, e l'opzione è attiva per impostazione predefinita se non è stata salvata una preferenza. Le scelte esistenti vengono rispettate e puoi disattivarla nelle Impostazioni.</p>
+<p><strong>Ricerca opzionale del produttore:</strong> quando "Cerca il produttore del dispositivo" è attivo nelle Impostazioni, Lazulite invia le prime tre coppie dell'indirizzo MAC del tuo dispositivo connesso a MACLookup per identificarne il produttore. Nessun'altra parte dell'indirizzo viene inviata, e l'opzione è attiva per impostazione predefinita se non è stata salvata una preferenza. Le scelte esistenti vengono rispettate e puoi disattivarla nelle Impostazioni.</p>
 <p><strong>Vuoi disattivarla?</strong> Vai su Impostazioni → Disattiva "Diagnostica degli arresti anomali" o "Cerca il produttore del dispositivo".</p>
 </div>
 </details>

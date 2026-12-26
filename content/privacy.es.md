@@ -24,7 +24,7 @@ Crashlytics puede conservar informes localmente mientras los diagnósticos está
 
 - Registros del sistema: los usuarios pueden optar por enviarnos registros del sistema para ayudarnos a resolver problemas técnicos. Aunque estos registros pueden ser útiles para el diagnóstico, también pueden contener información sensible sobre el dispositivo. El envío de registros es completamente voluntario.
 
-- Consulta del fabricante del dispositivo: cuando la opción "Consultar el fabricante del dispositivo" está activada, Lazulite envía los tres primeros pares de la dirección MAC del dispositivo Bluetooth conectado a MACLookup para identificar su proveedor. Esta opción está activada de forma predeterminada si no hay una preferencia guardada, y se respetan las elecciones existentes. Puedes desactivarla en Ajustes. No se envía ninguna otra parte de la dirección.
+- Consulta del fabricante del dispositivo: cuando la opción "Consultar el fabricante del dispositivo" está activada, Lazulite envía los tres primeros pares de la dirección MAC del dispositivo Bluetooth conectado a MACLookup para identificar su fabricante. Esta opción está activada de forma predeterminada si no hay una preferencia guardada, y se respetan las elecciones existentes. Puedes desactivarla en Ajustes. No se envía ninguna otra parte de la dirección.
 
 ## Cómo usamos tu información
 
@@ -46,7 +46,7 @@ No publicamos ni vendemos estas capturas, ni las distribuimos a terceros para su
 
 ## Compartición y transferencia de datos
 
-No **vendemos** ni intercambiamos tu información. Si activas los diagnósticos de fallos, Google Firebase Crashlytics recibe y procesa esos diagnósticos. Consulta la [Política de privacidad de Google](https://policies.google.com/privacy) para obtener información sobre sus prácticas de datos. Cuando la opción de consulta del fabricante del dispositivo está activada, MACLookup recibe la parte de la dirección MAC necesaria para identificar el proveedor. Si respondes a un cuestionario opcional, el servicio de encuestas solo recibe las respuestas que enviaste.
+No **vendemos** ni intercambiamos tu información. Si activas los diagnósticos de fallos, Google Firebase Crashlytics recibe y procesa esos diagnósticos. Consulta la [Política de privacidad de Google](https://policies.google.com/privacy) para obtener información sobre sus prácticas de datos. Cuando la opción de consulta del fabricante del dispositivo está activada, MACLookup recibe la parte de la dirección MAC necesaria para identificar el fabricante. Si respondes a un cuestionario opcional, el servicio de encuestas solo recibe las respuestas que enviaste.
 
 ## Protección de datos
 
